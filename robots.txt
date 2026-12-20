@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+Disallow: /products
+Disallow: /products/
+Disallow: /partnerships
+Disallow: /partnerships/
+
+# Explicitly allow major AI search & retrieval bots to read the updated site
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Reference to clean AI summary
+# https://wangflightsystems.com/llms.txt

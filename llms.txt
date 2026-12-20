@@ -1,0 +1,36 @@
+# Wang Flight Systems
+
+> Commercial aerospace company developing hydrogen-powered, Mach 5 (~3,800 mph) hypersonic airliners designed to operate from existing airports and connect the world in under 3 hours at affordable ticket prices.
+
+## Core Technology & Aircraft
+- **Miniliner™ (Current Target):** A 60-passenger compact hypersonic airliner built to fly the first commercial hypersonic passengers.
+- **Propulsion:** Powered by Rotating Detonation Turbojet (RDT) engines that burn hydrogen fuel in spinning shockwaves for high efficiency. A custom swirl recovery turbine captures high-energy supersonic swirling flow to power the compressor without sacrificing thrust, eliminating the need for mode transitions across the Mach envelope.
+- **Long-Term Fleet Scaling:** Scaling from the 60-passenger Miniliner™ to the 180-passenger **Wangliner™ Narrowbody**, followed by the **Wangliner™ Widebody** for high-capacity routes.
+
+## Engineering & Operations Philosophy
+- **Design Approach:** Focuses on cost, mechanical simplicity, and design for manufacturing rather than exotic complexity.
+- **Certification & Testing:** Collaborates with the FAA from day one to map load margins and failure modes, validating designs through simulation and ground test rigs before building flight vehicles.
+- **Vertical Integration:** Plans to manufacture and operate its own fleet in-house to control costs and quality.
+
+## Development Roadmap
+- **Stage 1 (Current · ~2 Years):** Core R&D and prototype engine lab testing across operating regimes upon funding.
+- **Stage 2 (~4 Years):** Propulsion scaling, materials selection, and preliminary aircraft design across aerodynamics, structures, controls, and avionics.
+- **Stage 3 (~3 Years):** Subsystem integration, flight testing, and FAA certification for safety, noise, and human factors.
+- **Stage 4 (~3 Years):** Certification completion, hydrogen ground operations, cabin systems, ticketing, and launch of initial commercial passenger routes.
+
+## Principles & Governance
+- **Civilian Mandate:** Strictly civilian commercial aviation; refuses all weapons research, defense funding, and military contracts.
+- **Aerospace Information Transparency Commitment:** Publishes scientific findings and preserves technical records for access upon request without patents or monetization (subject to ITAR restrictions requiring U.S. person verification and access licensing for controlled technical data).
+
+## Active Site Pages
+- [Home](https://wangflightsystems.com): Overview of the Miniliner™, Rotating Detonation Turbojet propulsion, roadmap, and civilian mandate.
+- [Company](https://wangflightsystems.com): Company background and mission.
+- [Governance](https://wangflightsystems.com): Corporate governance and oversight.
+- [Research Archives](https://wangflightsystems.com): Published scientific findings and technical records.
+- [Careers](https://wangflightsystems.com): Open roles and team opportunities.
+- [Press Releases](https://wangflightsystems.com): Official announcements and media updates.
+- [Contact](https://wangflightsystems.com): General inquiries and technical record access requests.
+
+## Deprecated Pages (Removed)
+- `/products` and `/partnerships` have been permanently removed and are no longer active.
+- `/employment` has been replaced with `/careers`.
